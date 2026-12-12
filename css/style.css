@@ -135,6 +135,8 @@ i { font-style: normal; }
 .xhair.is-view .xhair__box { width: 72px; height: 72px; border-color: var(--paper); background: rgba(232, 225, 210, .08); }
 .xhair.is-view .xhair__hint { color: #0d0f0c; background: var(--paper); }
 .xhair.is-link .xhair__box { width: 44px; height: 44px; border-color: var(--paper); }
+body.is-case .xhair, body.is-case .evidence-layer { opacity: 0; visibility: hidden; }
+body.is-case, body.is-case a, body.is-case button { cursor: auto; }
 @media (hover: hover) and (pointer: fine) {
   .xhair { display: block; }
   body.has-archive-cursor, body.has-archive-cursor a, body.has-archive-cursor button { cursor: none; }

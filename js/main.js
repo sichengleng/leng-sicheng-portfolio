@@ -661,7 +661,7 @@
     scroll.scrollTop = 0;
     caseEl.classList.add("is-open");
     caseEl.setAttribute("aria-hidden", "false");
-    document.body.classList.add("is-locked");
+    document.body.classList.add("is-locked", "is-case");
     if (!state.caseOpen) state.scrollY = window.scrollY;
     state.caseOpen = true;
     state.lastTrigger = trigger;
@@ -681,7 +681,7 @@
     const caseEl = $("#case");
     caseEl.classList.remove("is-open");
     caseEl.setAttribute("aria-hidden", "true");
-    document.body.classList.remove("is-locked");
+    document.body.classList.remove("is-locked", "is-case");
     state.caseOpen = false;
     state.current = null;
     if (!opts.fromHash) safeHistory("replaceState", location.pathname + location.search);
