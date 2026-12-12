@@ -2,6 +2,8 @@
 
 独立静态网站。暗色档案 / 编辑设计方向，内容为真实简历与课程作品。
 
+线上地址：<https://sichengleng.github.io/leng-sicheng-portfolio/>
+
 ## 本地预览
 
 ```bash
