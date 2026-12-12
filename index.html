@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>冷思成 / LENG SICHENG — 作品集 2026</title>
+  <meta name="description" content="冷思成的作品集：交互设计、视觉叙事与文化研究。包含第一人称档案恐怖游戏《第八页》、巴黎古监狱 HistoPad 研究与《观看练习》。">
+  <meta name="theme-color" content="#101210">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23101210'/%3E%3Crect x='14' y='14' width='36' height='36' fill='none' stroke='%23d34a32' stroke-width='3'/%3E%3Cpath d='M22 32h20M32 22v20' stroke='%23e8e1d2' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <div class="loader__top"><span>ARCHIVE / 3062839</span><span>2026</span></div>
+      <div class="loader__title">冷思成<em>LENG SICHENG</em></div>
+      <div class="loader__bar"><i id="loaderBar"></i></div>
+      <div class="loader__foot"><span>正在打开档案</span><span id="loaderNum">00</span></div>
+    </div>
+  </div>
+
+  <div class="xhair" id="cursor" aria-hidden="true">
+    <span class="xhair__h"></span>
+    <span class="xhair__v"></span>
+    <span class="xhair__box"></span>
+    <span class="xhair__rec">REC</span>
+    <span class="xhair__coord" id="cursorLabel">X 0000 / Y 0000</span>
+    <span class="xhair__hint" id="cursorHint">POINT / 指向</span>
+  </div>
+  <div class="evidence-layer" id="evidenceLayer" aria-hidden="true"></div>
+
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#top" data-cursor="link">
+      <span class="brand__mark">LSC</span>
+      <span class="brand__text">冷思成<em>LENG SICHENG</em></span>
+    </a>
+    <div class="topbar__mid"><i></i> OPEN TO COLLABORATION</div>
+    <div class="topbar__right">
+      <span class="topbar__clock" id="clock">GUIYANG 00:00</span>
+      <button class="menu-trigger" id="menuTrigger" aria-expanded="false" aria-controls="menu" data-cursor="link">
+        <span class="menu-trigger__lines"><i></i><i></i></span>
+        目录 <em>INDEX</em>
+      </button>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" aria-hidden="true">
+    <div class="menu__top">
+      <span>目录 / INDEX</span>
+      <button class="menu__close" id="menuClose" aria-label="关闭目录" data-cursor="link">关闭 <i>×</i></button>
+    </div>
+    <nav class="menu__nav">
+      <a href="#works" data-menu-link><span>01</span><b>选作</b><em>SELECTED WORKS</em><i>↗</i></a>
+      <a href="#method" data-menu-link><span>02</span><b>方法</b><em>METHOD</em><i>↗</i></a>
+      <a href="#archive" data-menu-link><span>03</span><b>档案</b><em>ARCHIVE</em><i>↗</i></a>
+      <a href="#timeline" data-menu-link><span>04</span><b>经历</b><em>CV / TIMELINE</em><i>↗</i></a>
+      <a href="#contact" data-menu-link><span>05</span><b>联系</b><em>CONTACT</em><i>↗</i></a>
+    </nav>
+    <div class="menu__foot">
+      <a href="mailto:sichengleng@ln.hk">sichengleng@ln.hk</a>
+      <span>GUIYANG / HONG KONG · 2026</span>
+    </div>
+    <div class="menu__bg" aria-hidden="true">档案</div>
+  </div>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero__grid">
+        <div class="hero__title">
+          <p class="kicker" data-reveal>设计 / 研究 / 代码</p>
+          <h1 class="display" data-split>冷思成</h1>
+          <div class="hero__en" data-reveal>
+            <span>LENG</span><span>SICHENG</span>
+            <em>PORTFOLIO / 2021—2026</em>
+          </div>
+        </div>
+        <div class="hero__aside">
+          <p class="hero__statement" data-reveal>我把研究、视觉与代码<br>放在同一张桌上，<br>试图让一段经验重新发生。</p>
+          <p class="hero__sub" data-reveal>艺术科技与商业硕士在读，平面设计学士。关注数字媒介如何保存记忆、组织知识、制造现场。</p>
+          <div class="hero__coords" data-reveal>
+            <span>26.6470° N</span><span>106.6302° E</span><span>GUIYANG, CN</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__stack" aria-label="作品预览">
+        <figure class="stack-card stack-card--a" data-parallax="0.035">
+          <img src="assets/works/page8/binder.webp" alt="《第八页》档案册界面">
+          <figcaption><span>01</span> 第八页 / 档案册</figcaption>
+        </figure>
+        <figure class="stack-card stack-card--b" data-parallax="0.055">
+          <img src="assets/works/histopad/histopad.webp" alt="巴黎古监狱 HistoPad 现场">
+          <figcaption><span>02</span> HistoPad / 现场</figcaption>
+        </figure>
+        <figure class="stack-card stack-card--c" data-parallax="0.08">
+          <img src="assets/works/looking/knife-detail.webp" alt="玉柄腰刀细节">
+          <figcaption><span>03</span> 观看练习 / 细节</figcaption>
+        </figure>
+      </div>
+
+      <div class="seal" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <defs><path id="sealPath" d="M100,100 m-70,0 a70,70 0 1,1 140,0 a70,70 0 1,1 -140,0"></path></defs>
+          <text><textPath href="#sealPath">档案 · 3062839 · 岭南大学 · 艺术科技与商业 · 2026 ·</textPath></text>
+        </svg>
+        <span>档</span>
+      </div>
+
+      <div class="hero__bottom">
+        <span class="scroll-cue"><i></i> SCROLL / 向下 · R 随机</span>
+        <span class="hero__count">01 — 03 <em>SELECTED WORKS</em></span>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>TECHNOLOGY × ART × CULTURE</span><i>✳</i><span>交互设计 / 视觉叙事 / 文化研究</span><i>✳</i>
+        <span>TECHNOLOGY × ART × CULTURE</span><i>✳</i><span>交互设计 / 视觉叙事 / 文化研究</span><i>✳</i>
+      </div>
+    </div>
+
+    <section class="works section" id="works">
+      <div class="section-head">
+        <div class="section-head__label"><span>01</span> SELECTED WORKS / 选作</div>
+        <h2 data-split>三件作品，<br>三种进入现场的方式。</h2>
+        <p class="section-head__note">游戏、研究、影像。它们共享同一个问题：界面如何让人重新经历一段经验，而不是只接收一个结论。</p>
+      </div>
+
+      <div class="work-list" id="workList">
+        <a class="work-row" href="#work/page8" data-work="page8" data-cursor="view">
+          <span class="work-row__no">01</span>
+          <span class="work-row__title"><b>第八页</b><em>THE EIGHTH PAGE</em></span>
+          <span class="work-row__type">第一人称档案恐怖游戏</span>
+          <span class="work-row__year">2026</span>
+          <span class="work-row__arrow">↗</span>
+        </a>
+        <a class="work-row" href="#work/histopad" data-work="histopad" data-cursor="view">
+          <span class="work-row__no">02</span>
+          <span class="work-row__title"><b>巴黎古监狱</b><em>HISTOPAD / MEDIATED HISTORY</em></span>
+          <span class="work-row__type">博物馆数字中介研究</span>
+          <span class="work-row__year">2026</span>
+          <span class="work-row__arrow">↗</span>
+        </a>
+        <a class="work-row" href="#work/looking" data-work="looking" data-cursor="view">
+          <span class="work-row__no">03</span>
+          <span class="work-row__title"><b>观看练习</b><em>EXERCISES IN LOOKING</em></span>
+          <span class="work-row__type">博物馆观看的四种语法</span>
+          <span class="work-row__year">2025</span>
+          <span class="work-row__arrow">↗</span>
+        </a>
+      </div>
+
+      <div class="work-preview" id="workPreview" aria-hidden="true">
+        <img alt="" id="workPreviewImg">
+        <span id="workPreviewLabel"></span>
+      </div>
+    </section>
+
+    <section class="method section" id="method">
+      <div class="section-head section-head--row">
+        <div class="section-head__label"><span>02</span> METHOD / 方法</div>
+        <p class="section-head__note">我不太相信“灵感”。更可靠的是把问题拆小，做出来，再让人试。</p>
+      </div>
+      <h2 class="method__line" data-split>观察 <i>/</i> 编码 <i>/</i> 转译</h2>
+      <div class="method__grid">
+        <article class="method-card" data-tilt>
+          <span class="method-card__no">01</span>
+          <h3>先看人，<br>不先看屏幕。</h3>
+          <p>访谈、现场笔记、动作观察。先记录人怎么绕路、怎么停下来、怎么放弃，再决定界面要做什么。</p>
+          <span class="method-card__tag">RESEARCH</span>
+        </article>
+        <article class="method-card" data-tilt>
+          <span class="method-card__no">02</span>
+          <h3>把想法<br>压成一个可测的原型。</h3>
+          <p>能点、能走、能出错。用最小的代码验证最关键的一个动作，而不是先做完整的外观。</p>
+          <span class="method-card__tag">PROTOTYPE</span>
+        </article>
+        <article class="method-card" data-tilt>
+          <span class="method-card__no">03</span>
+          <h3>让形式<br>承担意义。</h3>
+          <p>版式、声音、动效不是包装。它们决定观众在什么时刻停下来，以及停下来之后看见什么。</p>
+          <span class="method-card__tag">TRANSLATE</span>
+        </article>
+      </div>
+      <div class="method__note">
+        <span>WORKING NOTE / 2026</span>
+        <p>“一个界面最诚实的部分，是它决定不做什么。”</p>
+      </div>
+    </section>
+
+    <section class="archive section" id="archive">
+      <div class="section-head section-head--row">
+        <div class="section-head__label"><span>03</span> ARCHIVE / 实践档案</div>
+        <p class="section-head__note">一些没有做成网页的项目。它们仍然是方法的一部分。</p>
+      </div>
+      <div class="archive__grid">
+        <button class="archive-card" data-archive="rural" data-cursor="view">
+          <span class="archive-card__img"><img src="assets/archive/rural.webp" alt="山乡折叠 档案封面" loading="lazy"></span>
+          <span class="archive-card__meta"><i>A-04</i><i>2024</i></span>
+          <span class="archive-card__title"><b>山乡折叠</b><em>RURAL FOLD</em></span>
+          <span class="archive-card__type">乡村振兴数据叙事</span>
+        </button>
+        <button class="archive-card" data-archive="kite" data-cursor="view">
+          <span class="archive-card__img"><img src="assets/archive/kite.webp" alt="磨鹰 档案封面" loading="lazy"></span>
+          <span class="archive-card__meta"><i>A-05</i><i>2024</i></span>
+          <span class="archive-card__title"><b>磨鹰</b><em>THE KITE</em></span>
+          <span class="archive-card__type">非遗纪录与书籍设计</span>
+        </button>
+        <button class="archive-card" data-archive="maodi" data-cursor="view">
+          <span class="archive-card__img"><img src="assets/archive/maodi.webp" alt="毛弟 档案封面" loading="lazy"></span>
+          <span class="archive-card__meta"><i>A-06</i><i>2023</i></span>
+          <span class="archive-card__title"><b>毛弟</b><em>MAODI / CITY IP</em></span>
+          <span class="archive-card__type">城市 IP 与文旅视觉</span>
+        </button>
+        <button class="archive-card" data-archive="index" data-cursor="view">
+          <span class="archive-card__img"><img src="assets/archive/index.webp" alt="指数 档案封面" loading="lazy"></span>
+          <span class="archive-card__meta"><i>A-07</i><i>2025</i></span>
+          <span class="archive-card__title"><b>指数</b><em>INDEX / 20 YEARS</em></span>
+          <span class="archive-card__type">金融市场数据可视化</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="timeline section" id="timeline">
+      <div class="timeline__head">
+        <div class="section-head__label"><span>04</span> CV / 经历</div>
+        <h2>一条<br>不直的路。</h2>
+        <p>从印刷厂、书店、展厅，到研究所与交易大厅。不同的现场，训练的是同一种观察。</p>
+        <a class="text-link" href="assets/cv/Leng_Sicheng_CV.pdf" target="_blank" rel="noopener" data-cursor="link">下载简历 PDF <span>↗</span></a>
+      </div>
+      <div class="timeline__list" id="timelineList"></div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="contact__top">
+        <div class="section-head__label"><span>05</span> CONTACT / 联系</div>
+        <span class="contact__status"><i></i> 2026 · 寻找交互 / 策展 / 研究型实习</span>
+      </div>
+      <h2 class="contact__title" data-split>一起做点<br><em>值得留下的事。</em></h2>
+      <a class="contact__mail" href="mailto:sichengleng@ln.hk" data-cursor="link">sichengleng@ln.hk <span>↗</span></a>
+      <div class="contact__grid">
+        <div><span>PHONE</span><a href="tel:+8618685119397">+86 186 8511 9397</a></div>
+        <div><span>BASE</span><p>贵阳 / 香港</p></div>
+        <div><span>STUDY</span><p>岭南大学 · 艺术科技与商业<br>武汉理工 × UWTSD · 平面设计</p></div>
+        <div><span>ELSEWHERE</span><p>小红书 / 微信：可邮件索取</p></div>
+      </div>
+      <footer class="footer">
+        <span>© 2026 冷思成 / LENG SICHENG</span>
+        <span>本站为课程作业。作品图片版权归创作者与机构所有；非公开项目仅展示过程。</span>
+        <a href="#top" data-cursor="link">回到顶部 ↑</a>
+      </footer>
+    </section>
+  </main>
+
+  <div class="case" id="case" aria-hidden="true" role="dialog" aria-modal="true" aria-label="作品案例">
+    <div class="case__bar">
+      <button class="case__back" id="caseBack" data-cursor="link"><i>←</i> 返回目录 <span>INDEX</span></button>
+      <span class="case__barTitle" id="caseBarTitle"></span>
+      <span class="case__barCount" id="caseBarCount"></span>
+    </div>
+    <div class="case__scroll" id="caseScroll">
+      <article class="case__content" id="caseContent"></article>
+    </div>
+  </div>
+
+  <noscript><div class="noscript">这个作品集需要 JavaScript 才能展示交互。请开启后重新加载。</div></noscript>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
